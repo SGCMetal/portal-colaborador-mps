@@ -1,0 +1,21 @@
+Portal del Colaborador MPS - VERSIÓN FINAL DE TRABAJO
+
+Contenido integrado:
+- Calidad / SGC: Política de Calidad, Misión, Visión, Valores y DC-SGC-009 Guía básica para el uso correcto del SGC.
+- Personal / RH: Reglamento Interno DC-RHU-002 y notas informativas de asistencia, gafete, comedor y áreas comunes.
+- Seguridad: notas informativas y EPP obligatorio con iconos.
+- Comunicados: gestionables mediante data/comunicados.csv y scripts/generar_comunicados.py.
+- Buzón del Colaborador: permite sugerencias, quejas, necesidades o comentarios de forma anónima o con nombre.
+
+Responsabilidades definidas:
+- Administrador del portal: Coordinador del SGC.
+- Comunicados: RH / SGC / Dirección.
+- Buzón del Colaborador: RH / SGC / Dirección.
+- Revisión del buzón: quincenal.
+- Revisión de comunicados: quincenal.
+- Respaldo: periódico.
+
+Pendiente para etapa posterior:
+- Definir alojamiento del portal.
+- Generar QR definitivo.
+- Cargar mapa de procesos si se decide publicarlo.

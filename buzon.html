@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buzón del Colaborador - Portal del Colaborador MPS</title>
+  <meta name="description" content="Buzón del Colaborador MPS para sugerencias, quejas, necesidades o comentarios.">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-page="buzon">
+  <header class="module-header vivid buzon creative-module">
+    <div class="hero-deco hero-deco-a"></div>
+    <div class="hero-deco hero-deco-b"></div>
+    <div class="hero-ring hero-ring-a"></div>
+    <a href="index.html" class="back-link">← Regresar al inicio</a>
+    <div class="module-hero-row">
+      <div class="section-icon-badge icon-buzon">💬</div>
+      <div>
+        <p class="kicker">Escucha interna</p>
+        <h1>Buzón del Colaborador</h1>
+        <p>Comparte una sugerencia, queja, necesidad o comentario. Puede ser anónimo o con tus datos.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <section class="feature-strip bold buzon creative-panel">
+      <div class="feature-strip-head">
+        <p class="tag">Participación</p>
+        <h2>Tu opinión ayuda a mejorar</h2>
+        <p class="insight-line">Usa este espacio con respeto y claridad. La información será revisada por el responsable asignado.</p>
+      </div>
+      <ul class="bullet-highlights buzon">
+        <li>Sugerencias de mejora</li>
+        <li>Necesidades del área</li>
+        <li>Quejas o comentarios</li>
+      </ul>
+    </section>
+
+    <section class="module-content buzon lively creative-panel">
+      <div class="section-heading">
+        <p class="tag">Formulario</p>
+        <h2>Enviar comentario</h2>
+        <p>Selecciona si deseas enviar tu comentario de forma anónima o con tus datos.</p>
+      </div>
+
+      <form id="form-buzon" class="buzon-form">
+        <label class="form-field">
+          <span>Tipo de mensaje</span>
+          <select name="tipo" required>
+            <option value="">Selecciona una opción</option>
+            <option value="Sugerencia">Sugerencia</option>
+            <option value="Queja">Queja</option>
+            <option value="Necesidad">Necesidad</option>
+            <option value="Comentario">Comentario</option>
+          </select>
+        </label>
+
+        <label class="form-field">
+          <span>Área relacionada</span>
+          <select name="area" required>
+            <option value="">Selecciona una opción</option>
+            <option value="General">General</option>
+            <option value="Calidad / SGC">Calidad / SGC</option>
+            <option value="RH">RH</option>
+            <option value="Seguridad">Seguridad</option>
+            <option value="Producción">Producción</option>
+            <option value="Mantenimiento">Mantenimiento</option>
+            <option value="Almacén">Almacén</option>
+            <option value="Otro">Otro</option>
+          </select>
+        </label>
+
+        <fieldset class="form-field radio-card">
+          <legend>Modo de envío</legend>
+          <label><input type="radio" name="modo" value="Anónimo" checked> Anónimo</label>
+          <label><input type="radio" name="modo" value="Con nombre"> Con nombre</label>
+        </fieldset>
+
+        <div id="datos-personales" class="form-grid hidden">
+          <label class="form-field">
+            <span>Nombre</span>
+            <input type="text" name="nombre" placeholder="Opcional si eliges con nombre">
+          </label>
+          <label class="form-field">
+            <span>Área / puesto</span>
+            <input type="text" name="puesto" placeholder="Opcional">
+          </label>
+        </div>
+
+        <label class="form-field">
+          <span>Mensaje</span>
+          <textarea name="mensaje" rows="6" maxlength="1200" required placeholder="Escribe aquí tu sugerencia, queja, necesidad o comentario..."></textarea>
+          <small>Máximo 1200 caracteres.</small>
+        </label>
+
+        <label class="form-field">
+          <span>¿Requiere atención?</span>
+          <select name="requiere_atencion" required>
+            <option value="No urgente">No urgente</option>
+            <option value="Requiere seguimiento">Requiere seguimiento</option>
+            <option value="Importante">Importante</option>
+          </select>
+        </label>
+
+        <div class="privacy-note">
+          <strong>Nota:</strong> Si eliges “Anónimo”, no se solicitará tu nombre y esta versión no guarda IP en el archivo del buzón. Evita incluir datos personales dentro del mensaje si deseas mantener el anonimato.
+        </div>
+
+        <button type="submit" class="btn submit-btn">Enviar mensaje</button>
+        <p id="buzon-respuesta" class="form-response" role="status"></p>
+      </form>
+    </section>
+
+    <section class="support-note polished buzon creative-note">
+      <strong>Uso responsable</strong>
+      <span>Este buzón es para mejorar la comunicación interna. Los mensajes deberán revisarse de forma confidencial y respetuosa.</span>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Navegación principal">
+    <a href="index.html" class="bottom-link">Inicio</a>
+    <a href="calidad.html" class="bottom-link">Calidad</a>
+    <a href="rh.html" class="bottom-link">RH</a>
+    <a href="seguridad.html" class="bottom-link">Seguridad</a>
+    <a href="comunicados.html" class="bottom-link">Avisos</a>
+    <a href="buzon.html" class="bottom-link active">Buzón</a>
+  </nav>
+
+  <footer>
+    <p>Portal del Colaborador MPS · Versión final</p>
+  </footer>
+
+  <script src="js/portal.js"></script>
+</body>
+</html>

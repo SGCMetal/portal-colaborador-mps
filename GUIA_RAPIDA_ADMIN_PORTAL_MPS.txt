@@ -1,0 +1,33 @@
+GUÍA RÁPIDA - ADMINISTRACIÓN DEL PORTAL DEL COLABORADOR MPS
+
+1. INICIAR EL PORTAL
+Abrir el archivo iniciar_portal.bat.
+Después ingresar en la computadora a: http://localhost:8000
+Desde celular, usar la IP de la computadora en la misma red Wi-Fi.
+
+2. RESPONSABLES
+Administrador del portal: Coordinador del SGC.
+Comunicados: RH / SGC / Dirección.
+Buzón del Colaborador: RH / SGC / Dirección.
+
+3. BUZÓN DEL COLABORADOR
+Los mensajes se guardan en: data/buzon_colaborador.csv
+Revisión: quincenal.
+El archivo no guarda IP de origen.
+El respaldo debe realizarse periódicamente.
+
+4. COMUNICADOS
+Editar: data/comunicados.csv
+Después ejecutar: scripts/generar_comunicados.py
+Los comunicados deberán revisarse de forma quincenal.
+Los comunicados cerrados u obsoletos deberán retirarse del portal o conservarse solo como respaldo interno.
+
+5. DOCUMENTOS
+Los documentos se colocan en las carpetas dentro de docs/.
+Para actualizar la lista de documentos, editar data/documentos.json.
+No publicar documentos sensibles como dibujos de cliente, contratos, precios, parámetros críticos o registros con datos personales.
+
+6. PENDIENTES POSTERIORES
+Definir alojamiento del portal.
+Generar QR definitivo.
+Cargar mapa de procesos si se decide publicarlo.

@@ -1,0 +1,52 @@
+CONTROL INTERNO SUGERIDO - BUZÓN DEL COLABORADOR MPS
+
+Objetivo:
+Establecer un medio interno para recibir sugerencias, quejas, necesidades o comentarios del personal, permitiendo el envío anónimo o con nombre.
+
+Medio:
+Portal del Colaborador MPS - sección Buzón del Colaborador.
+
+Tipos de mensaje:
+- Sugerencia
+- Queja
+- Necesidad
+- Comentario
+
+Responsable sugerido de revisión:
+RH / Coordinador del SGC / Dirección General, según defina MPS.
+
+Frecuencia sugerida:
+Revisión semanal o quincenal.
+
+Registro:
+data/buzon_colaborador.csv
+
+Campos principales:
+- Folio
+- Fecha y hora
+- Tipo de mensaje
+- Área relacionada
+- Modo: Anónimo / Con nombre
+- Mensaje
+- Requiere atención
+- Estatus de revisión
+- Responsable de revisión
+- Comentarios de seguimiento
+
+Estatus sugeridos:
+- Pendiente de revisión
+- En revisión
+- Requiere acción
+- Cerrado
+- No procede
+
+Reglas de uso:
+1. El buzón debe usarse con respeto y claridad.
+2. Los mensajes anónimos no deben solicitar datos personales.
+3. Si el colaborador desea seguimiento personal, puede elegir envío con nombre.
+4. La información debe tratarse de forma confidencial.
+5. Las quejas o sugerencias que requieran acción deben documentarse con seguimiento.
+6. Los temas urgentes de seguridad no deben esperar al buzón; deben reportarse de inmediato al responsable del área.
+
+Nota importante:
+Esta versión no guarda IP de origen en el archivo CSV del buzón para proteger mejor el anonimato.
